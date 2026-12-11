@@ -18,10 +18,3 @@ I actively contribute to the [Module Federation](https://github.com/module-feder
 ## Stack
 
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vite,webpack,nodejs,pnpm,aws,kubernetes,docker" alt="TypeScript, React, Next.js, Vite, Webpack, Node.js, pnpm, AWS, Kubernetes, Docker" />
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dmchoi77/dmchoi77/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/dmchoi77/dmchoi77/output/github-snake.svg" alt="Contribution graph snake animation" />
-</picture>
